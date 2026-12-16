@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b0b0d">
+  <title>AfroWave Global — Discover Music</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#"><span class="brand-mark">A</span> AFROWAVE <b>GLOBAL</b></a>
+    <span class="status"><i></i> WORLDWIDE MUSIC</span>
+  </header>
+
+  <main>
+    <section class="hero">
+      <p class="eyebrow">YOUR SOUND. THE WHOLE WORLD.</p>
+      <h1>Discover what<br><span>the world is playing.</span></h1>
+      <p class="sub">Explore music across genres, countries and cultures.</p>
+      <form id="searchForm" class="search">
+        <span aria-hidden="true">⌕</span>
+        <input id="searchInput" type="search" placeholder="Search songs, artists or genres..." autocomplete="off">
+        <button type="submit">SEARCH</button>
+      </form>
+      <div class="chips" id="genres">
+        <button class="chip active" data-genre="">All music</button>
+        <button class="chip" data-genre="Afrobeats">Afrobeats</button>
+        <button class="chip" data-genre="Amapiano">Amapiano</button>
+        <button class="chip" data-genre="Afropop">Afropop</button>
+      </div>
+    </section>
+
+    <section class="section-head">
+      <div><p class="eyebrow">EXPLORE</p><h2>Trending sounds</h2></div>
+      <span class="live-label">GLOBAL DISCOVERY</span>
+    </section>
+
+    <div id="notice" class="notice">Loading music catalogue…</div>
+    <section id="trackGrid" class="track-grid" aria-live="polite"></section>
+
+    <section class="video-panel">
+      <div><p class="eyebrow">WATCH</p><h2>Music videos</h2>
+      <p>Discover videos from sources that allow playback and downloads.</p></div>
+      <span class="video-icon">▶</span>
+    </section>
+  </main>
+
+  <footer><span>© <span id="year"></span> AfroWave Global</span><span>Music discovery with respect for artists' rights.</span></footer>
+  <script src="/app.js"></script>
+</body>
+</html>
